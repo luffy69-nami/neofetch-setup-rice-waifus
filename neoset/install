@@ -1,0 +1,8 @@
+#!/bin/bash
+
+sudo cp -r neofetch ~/.config/
+
+sudo cp neofetch/hentaifetch /usr/local/bin/
+sudo cp neofetch/lswallpaper /usr/local/bin/
+sudo cp neofetch/neo_repeat /usr/local/bin/
+sudo cp neofetch/repeat /usr/local/bin/
